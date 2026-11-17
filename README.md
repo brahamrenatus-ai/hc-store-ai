@@ -47,7 +47,7 @@ docs/       PRD dan dokumen pendukung
 - Salin `.env.example` menjadi `.env` bila perlu menjalankan layanan.
 
 ## Kerja tim
-Setiap anggota bekerja di branch `<nama>/TASK-NNN-<topik>` (mis. `abraham/TASK-007-facts`) dan menggabungkannya ke `main` lewat pull request. Milestone mingguan dan urutan pekerjaan mengikuti `docs/prd-ae.md` §25.
+Setiap anggota bekerja di branch `<jenis>/<topik>` (mis. `docs/istilah-kontrak`, `feat/dataset-latih`) dan menggabungkannya ke `main` lewat pull request. Milestone mingguan dan urutan pekerjaan mengikuti `docs/prd-ae.md` §25.
 
 ## Data
 Semua data di repo ini sintetis dan diberi label. Catatan penjualan toko masih manual, dan angka keuangan asli toko bersifat rahasia, jadi tidak ada data asli toko maupun data pribadi di sini.

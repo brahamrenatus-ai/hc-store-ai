@@ -1,0 +1,4 @@
+restock_id,product_id,stockout_date,restock_date,stockout_days,stock_before,restock_qty,stock_after,reason,status
+R1,P-B,2026-09-05,2026-09-07,2,0,10,10,stockout,completed
+R2,P-A,2026-09-06,2026-09-06,0,3,10,13,low_stock,completed
+R3,P-A,2026-09-09,,,0,,,stockout,completed

@@ -3,3 +3,6 @@
 *.jpg binary
 *.pkl binary
 *.joblib binary
+
+# Data sintetis disimpan byte demi byte supaya SHA-256 di data/README.md tetap cocok.
+data/**/*.csv -text

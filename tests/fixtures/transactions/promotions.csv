@@ -1,0 +1,4 @@
+promotion_id,product_id,start_date,end_date,discount_pct
+PR1,P-A,2026-09-02,2026-09-03,10
+PR2,P-B,2026-09-09,2026-09-10,20
+PR3,P-C,2026-09-06,2026-09-09,15

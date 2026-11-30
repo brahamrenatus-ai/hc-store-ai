@@ -17,6 +17,7 @@ build/
 
 # Data asli toko tidak boleh masuk repo
 data/private/
+data/derived/
 
 # OS
 .DS_Store

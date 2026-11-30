@@ -1,0 +1,9 @@
+transaction_id,transaction_date,total_amount,payment_method,status,timezone
+T01,2026-09-01 10:00:00,500000,Tunai,completed,Asia/Makassar
+T02,2026-09-02 12:00:00,90000,QRIS,completed,Asia/Makassar
+T03,2026-09-03 23:30:00,300000,Tunai,completed,Asia/Jakarta
+T04,2026-09-05 09:00:00,300000,Tunai,voided,Asia/Makassar
+T05,2026-09-06 15:00:00,400000,QRIS,returned,Asia/Makassar
+T06,2026-09-07 11:00:00,510000,Transfer Bank,completed,Asia/Makassar
+T07,2026-09-10 20:00:00,160000,QRIS,completed,Asia/Makassar
+T08,2026-09-08 08:00:00,100000,Tunai,completed,Asia/Makassar

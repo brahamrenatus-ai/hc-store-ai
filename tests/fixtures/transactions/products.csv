@@ -1,0 +1,5 @@
+product_id,product_name,category,purchase_price,selling_price,stock,min_stock,listed_from,listed_until
+P-A,Sandal Sintetis A,Sandal,60000,100000,20,5,2026-08-01,
+P-B,Sneakers Sintetis B,Sneakers,120000,200000,10,3,2026-09-04,
+P-C,Formal Sintetis C,Formal,180000,300000,5,2,2026-09-01,2026-09-07
+P-D,Slip-on Sintetis D,Slip-on,90000,150000,8,2,2026-10-01,

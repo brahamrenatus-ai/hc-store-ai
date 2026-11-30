@@ -28,9 +28,17 @@ if [ -f .env ]; then
     line=$(printf '%s' "$line" | tr -d '\r')
     case "$line" in ''|\#*) continue ;; esac
     line=${line#export }
+    key=${line%%=*}
     val=${line#*=}
     val=$(printf '%s' "$val" | sed -e 's/^["'\'']//' -e 's/["'\'']$//')
     [ ${#val} -ge 8 ] || continue
+    # Nilai yang sama dengan nilai kunci itu di .env.example sudah publik (mis. zona waktu).
+    if [ -f .env.example ]; then
+      ex=$(grep -E "^(export )?$key=" .env.example | head -n 1 | tr -d '\r')
+      ex=${ex#export }
+      ex=$(printf '%s' "${ex#*=}" | sed -e 's/^["'\'']//' -e 's/["'\'']$//')
+      [ -n "$ex" ] && [ "$ex" = "$val" ] && continue
+    fi
     if grep -q -F -- "$val" "$tmp"; then
       echo "Commit ditolak: nilai dari .env ikut tertulis di perubahan yang di-stage."
       exit 1
